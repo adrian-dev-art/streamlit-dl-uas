@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+bin/
+include/
+share/
+
+# Environment Variables (CRITICAL: Contains API Keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Data & Models (Optional: Ignore if you want to keep them out of Git)
+# *.csv
+# *.joblib
+# *.pkl
+
+# Temporary files
+*.log
+tmp/
+temp/
+20260108-UAS-Deep Learning.pdf
+ 20260108-UAS-Deep Learning.pdf
+ARCHITECTURE.md
+Prabowo Subianto.csv
+Prabowo_Subianto_Labeled.csv
+QUICKSTART.md
+QUICK_EDIT_GUIDE.md
+README.md
+README_DASHBOARD.md
+REFACTORING_SUMMARY.md
+UAS_DeepLearning_20221310101.ipynb
+debug_scraper.py
+hasil_analisis_manual_scraping.csv
+labeling_groq.py

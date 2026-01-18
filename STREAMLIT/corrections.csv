@@ -1,0 +1,5 @@
+timestamp,text,predicted,corrected
+2026-01-12 13:11:19,prabowo is the next president,Negative,Positive
+2026-01-12 13:11:51,Prabowo  is the next president,Negative,Sarkas
+2026-01-12 13:11:59,Prabowo  is the next president,Negative,Positive
+2026-01-12 13:12:03,Prabowo  is the next president,Negative,Positive
