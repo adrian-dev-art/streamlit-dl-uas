@@ -4,12 +4,17 @@ Handles article analysis functionality
 """
 import streamlit as st
 import pandas as pd
-from .scraper import scrape_article
-from .ai_analysis import analyze_text, extract_keywords, translate_batch, generate_summary_insight
-from .database import find_relevant_from_database
-from .visualizations import render_metrics, render_visualizations
+from .scraper import _20221310101_scrape_article as scrape_article
+from .ai_analysis import (
+    _20221310101_analyze_text as analyze_text,
+    _20221310101_extract_keywords as extract_keywords,
+    _20221310101_translate_batch as translate_batch,
+    _20221310101_generate_summary_insight as generate_summary_insight
+)
+from .database import _20221310101_find_relevant_from_database as find_relevant_from_database
+from .visualizations import _20221310101_render_metrics as render_metrics, _20221310101_render_visualizations as render_visualizations
 
-def render_article_analysis_page():
+def _20221310101_render_article_analysis_page():
     """Render the article analysis page"""
     st.markdown("""
         <div class="title-container">

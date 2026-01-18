@@ -5,7 +5,7 @@ Handles all chart rendering and metric displays
 import streamlit as st
 import plotly.express as px
 
-def render_metrics(df_results):
+def _20221310101_render_metrics(df_results):
     """Render metrics cards"""
     total = len(df_results)
     # Support both English and Indonesian labels
@@ -23,7 +23,7 @@ def render_metrics(df_results):
     with m4:
         st.markdown(f'<div class="metric-card"><i class="fas fa-minus-circle" style="font-size: 24px; color: #94a3b8;"></i><h3 style="margin-top: 12px; color: #ffffff;">Netral</h3><h1 style="color:#94a3b8">{neu}</h1><p style="color: #ffffff;">{(neu/total*100):.1f}%</p></div>', unsafe_allow_html=True)
 
-def render_visualizations(df_results):
+def _20221310101_render_visualizations(df_results):
     """Render visualization charts"""
     st.markdown("### <i class='fas fa-chart-pie'></i> Visual Analysis", unsafe_allow_html=True)
     c1, c2 = st.columns(2)

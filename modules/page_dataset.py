@@ -6,7 +6,7 @@ import streamlit as st
 import pandas as pd
 import os
 
-def render_dataset_page():
+def _20221310101_render_dataset_page():
     """Render the dataset management page"""
     st.markdown("""
         <div class="title-container">

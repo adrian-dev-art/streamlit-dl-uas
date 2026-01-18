@@ -16,37 +16,37 @@ Author: NIM 20221310101
 Course: UAS Deep Learning 2026
 """
 
-# Import modular components
+import streamlit as st
+# Import modular components with NIM prefix
 from modules import (
-    set_page_config,
-    load_custom_css,
-    initialize_session_state,
-    render_sidebar,
-    render_article_analysis_page,
-    render_crisp_dm_page,
-    render_dataset_page
+    set_page_config as _20221310101_set_page_config,
+    load_custom_css as _20221310101_load_custom_css,
+    initialize_session_state as _20221310101_initialize_session_state,
+    render_sidebar as _20221310101_render_sidebar,
+    render_article_analysis_page as _20221310101_render_article_analysis_page,
+    render_crisp_dm_page as _20221310101_render_crisp_dm_page,
+    render_dataset_page as _20221310101_render_dataset_page
 )
 
-def main():
+def _20221310101_main():
     """Main application entry point"""
     # Configuration
-    set_page_config()
-    load_custom_css()
-    initialize_session_state()
+    _20221310101_set_page_config()
+    _20221310101_load_custom_css()
+    _20221310101_initialize_session_state()
 
     # Sidebar Navigation
-    render_sidebar()
+    _20221310101_render_sidebar()
 
     # Page Routing
     current_page = st.session_state.current_page
 
     if current_page == 'Article Analysis':
-        render_article_analysis_page()
+        _20221310101_render_article_analysis_page()
     elif current_page == 'CRISP-DM':
-        render_crisp_dm_page()
+        _20221310101_render_crisp_dm_page()
     elif current_page == 'Dataset':
-        render_dataset_page()
+        _20221310101_render_dataset_page()
 
 if __name__ == "__main__":
-    import streamlit as st
-    main()
+    _20221310101_main()

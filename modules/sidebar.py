@@ -4,7 +4,7 @@ Handles sidebar rendering and navigation
 """
 import streamlit as st
 
-def render_sidebar():
+def _20221310101_render_sidebar():
     """Render sidebar with navigation"""
     with st.sidebar:
         st.markdown("""

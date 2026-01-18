@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-def set_page_config():
+def _20221310101_set_page_config():
     """Set Streamlit page configuration"""
     st.set_page_config(
         page_title="Sentiment Analysis Dashboard",
@@ -17,7 +17,7 @@ def set_page_config():
         initial_sidebar_state="expanded"
     )
 
-def load_custom_css():
+def _20221310101_load_custom_css():
     """Load custom CSS styling for the dashboard - PREMIUM MODERN THEME"""
     st.markdown("""
         <style>
@@ -222,7 +222,7 @@ def load_custom_css():
         </style>
     """, unsafe_allow_html=True)
 
-def initialize_session_state():
+def _20221310101_initialize_session_state():
     """Initialize session state variables"""
     if 'authenticated' not in st.session_state:
         st.session_state.authenticated = False

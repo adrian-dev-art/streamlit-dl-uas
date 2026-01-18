@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 import streamlit as st
 
 @st.cache_data(ttl=600)
-def scrape_article(url):
+def _20221310101_scrape_article(url):
     """Scrape article content and comments from URL"""
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}

@@ -32,7 +32,7 @@ STOPWORDS = {
     'shouldn', "shouldn't", 'wasn', "wasn't", 'weren', "weren't", 'won', "won't", 'wouldn', "wouldn't"
 }
 
-def render_crisp_dm_page():
+def _20221310101_render_crisp_dm_page():
     """Render the CRISP-DM methodology page with interactive workflow"""
     st.markdown("""
         <div class="title-container">

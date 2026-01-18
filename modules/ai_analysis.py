@@ -8,7 +8,7 @@ from groq import Groq
 import streamlit as st
 
 @st.cache_data(ttl=1800)
-def analyze_text(text):
+def _20221310101_analyze_text(text):
     """Analyze text sentiment using AI models"""
     try:
         client = Groq(api_key=os.getenv("GROQ_API_KEY"))
@@ -32,7 +32,7 @@ def analyze_text(text):
         return None
 
 @st.cache_data(ttl=1800)
-def extract_keywords(article_content):
+def _20221310101_extract_keywords(article_content):
     """Extract keywords from article using AI models"""
     try:
         client = Groq(api_key=os.getenv("GROQ_API_KEY"))
@@ -49,7 +49,7 @@ def extract_keywords(article_content):
         return []
 
 @st.cache_data(ttl=3600)
-def translate_batch(texts):
+def _20221310101_translate_batch(texts):
     """Translate a list of texts to Indonesian using AI models"""
     try:
         if not texts:
@@ -78,7 +78,7 @@ def translate_batch(texts):
         return texts  # Fallback to original texts on error
 
 @st.cache_data(ttl=1800)
-def generate_summary_insight(df_results):
+def _20221310101_generate_summary_insight(df_results):
     """Generate a summary insight based on analysis results using AI models"""
     try:
         # Calculate stats

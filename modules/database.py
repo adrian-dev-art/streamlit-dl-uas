@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 
 @st.cache_data(ttl=600)
-def find_relevant_from_database(keywords):
+def _20221310101_find_relevant_from_database(keywords):
     """Find relevant database entries based on keywords"""
     try:
         base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
